@@ -1,4 +1,4 @@
-# Andrey Sachuk: Senior Unity Developer
+# Andrei Sachuk: Senior Unity Developer
 
 [Русский](README.md) | English
 
