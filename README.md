@@ -4,11 +4,11 @@
 
 5+ лет разрабатываю мобильные игры под iOS/Android (mid-core и casual),
 включая Rush Royale в MY.GAMES (55M+ установок). Фокус: gameplay/meta/UI
-системы, performance engineering, live-ops, server-driven архитектура.
+системы, оптимизация производительности, live-ops, server-driven системы.
 
 Сейчас использую AI-агентов (Devin CLI, Windsurf) в ежедневной разработке:
-декомпозирую задачи, проектирую решение, ревьюю diff и отвечаю за
-корректность результата.
+разбиваю задачи на части, проектирую решения, проверяю результат
+и отвечаю за его качество.
 
 ## Избранные проекты
 
@@ -23,13 +23,14 @@
 - **[ZooWorldPrototype](https://github.com/ac0nite/ZooWorldPrototype)**:
   Unity-прототип по тестовому ТЗ: архитектура под ~1000 видов, PhysX, uGUI HUD.
 - **[EventsService](https://github.com/ac0nite/EventsService)**:
-  offline-first сервис аналитических событий для Unity: буферизация на диске,
-  батчинг, доставка через UniTask.
+  сервис аналитических событий для Unity: работает офлайн, буферизует
+  события на диске, отправляет батчами через UniTask.
 - **[Match3Generator](https://github.com/ac0nite/Match3Generator)**:
-  консольный генератор/решатель match-3 полей на .NET: unsafe-пулы памяти,
-  многопоточность, хэширование.
+  консольный генератор и решатель полей match-3 на .NET: пулы на
+  unsafe-памяти, многопоточность, дедупликация раскладок.
 - **[CoinFlightSystem](https://github.com/ac0nite/CoinFlightSystem)**:
-  UPM-пакет системы полёта монет (reward feedback), пулинг без аллокаций.
+  UPM-пакет анимации наград: полёт монет UI→UI и World→UI, пулинг
+  без аллокаций в рантайме.
 
 ## Стек
 
