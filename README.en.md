@@ -6,8 +6,8 @@
 Rush Royale at MY.GAMES (55M+ installs). Focus: gameplay/meta/UI systems,
 performance engineering, live-ops, server-driven architecture.
 
-I use AI agents (Devin CLI, Windsurf) in daily development: I decompose tasks,
-design solutions, review diffs, and own correctness.
+I use AI agents (Devin CLI, Windsurf) in daily development: I break tasks
+down, design solutions, review the results, and own correctness.
 
 ## Selected work
 
