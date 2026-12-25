@@ -1,5 +1,7 @@
 # Andrey Sachuk — Senior Unity Developer
 
+English | [Русский](README.ru.md)
+
 5+ years building mobile games for iOS/Android (mid-core and casual), including
 Rush Royale at MY.GAMES (55M+ installs). Focus: gameplay/meta/UI systems,
 performance engineering, live-ops, server-driven architecture.
